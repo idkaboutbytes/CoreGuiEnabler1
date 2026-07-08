@@ -29,7 +29,8 @@ const Signal = require("./roblox_packages/Signal")
 type State = {
 	enabled: boolean,
 	onChanged: (isEnabled: boolean) -> (),
-	disabledBy: { [any]: true },
+	-- Optional value so a key can be cleared with `nil` (release) under strict.
+	disabledBy: { [any]: true? },
 }
 
 --> Constants
