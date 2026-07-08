@@ -1,0 +1,12 @@
+# https://kampfkarren.github.io/selene/roblox.html
+
+std = "luau+roblox"
+
+[lints]
+shadowing = "allow"
+multiple_statements = "allow"
+parenthese_conditions = "allow"
+constant_table_comparison = "warn"
+if_same_then_else = "allow"
+mixed_table = "allow"
+unused_variable = "warn"

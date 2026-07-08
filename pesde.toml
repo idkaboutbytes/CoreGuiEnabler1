@@ -1,0 +1,26 @@
+name = "3soulure/coreguienabler"
+version = "0.1.0"
+license = "MIT"
+
+[target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
+
+[indices]
+default = "https://github.com/pesde-pkg/index"
+
+[wally_indices]
+default = "https://github.com/UpliftGames/wally-index"
+
+[scripts]
+
+[dev_dependencies]
+
+
+[engines]
+pesde = "^0.7.0"
+
+
+[dependencies]
+Signal = {wally = "lucasmzreal/fastsignal", version = "^10.4.0"}

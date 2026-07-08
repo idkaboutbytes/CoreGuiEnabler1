@@ -1,0 +1,15 @@
+{
+  "name": "CoreGuiEnabler",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Packages": {
+        "$className": "Folder",
+        "CoreGuiEnabler": {
+          "$path": "src"
+        }
+      }
+    }
+  }
+}
