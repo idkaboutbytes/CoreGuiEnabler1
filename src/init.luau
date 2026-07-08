@@ -166,7 +166,17 @@ end
 
 function CoreGuiEnabler.Destroy(self: CoreGuiEnabler)
 	self.Changed:DisconnectAll()
-	table.clear(self._states)
+
+	-- Reset every state back to enabled so no CoreGui is left disabled by us.
+	for _, data in self._states do
+		if not data.enabled then
+			data.enabled = true
+			data.onChanged(true)
+		end
+	end
+
+	table.clear(self)
+	setmetatable(self, nil)
 end
 
 return CoreGuiEnabler.new()
